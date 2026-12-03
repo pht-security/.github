@@ -20,10 +20,10 @@
   -->
 
   <img
-    src="./logo.png"
-    alt="PHT Security System Logo"
-    width="420"
-  />
+  src="./logo.png"
+  alt="PHT Security System Logo"
+  width="240"
+/>
 
   <br>
   <br>
